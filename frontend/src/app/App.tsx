@@ -1,7 +1,7 @@
+import RegisterPage from '../features/auth/RegisterPage';
+
 function App() {
-  return (
-    <h1>DataShare</h1>
-  );
+  return <RegisterPage />;
 }
 
 export default App;
